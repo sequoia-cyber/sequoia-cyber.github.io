@@ -1,0 +1,11 @@
+# 桌面版构建目录与打包产物（不入库）
+desktop/
+班级工具箱.exe
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+
+# WorkBuddy 项目数据
+.workbuddy/
